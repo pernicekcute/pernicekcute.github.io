@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#000000">
+    <link rel="manifest" href="manifest.json">
+    <title>My Web App</title>
+</head>
+<body>
+
+    <h1>Welcome to my Web App!</h1>
+    <p>This website works in standalone mode.</p>
+
+    <script>
+        const isApp =
+            window.matchMedia("(display-mode: standalone)").matches ||
+            window.navigator.standalone === true;
+
+        if (isApp) {
+            alert("Welcome to the Web App! 👋");
+        }
+    </script>
+
+</body>
+</html>
